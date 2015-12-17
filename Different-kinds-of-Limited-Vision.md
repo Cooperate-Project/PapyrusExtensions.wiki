@@ -13,7 +13,7 @@ Here are some examples:
 
 [This CSS file is for People with Anchromasie](https://github.com/Cooperate-Project/PapyrusExtensions/blob/master/de.cooperateproject.papyrus.themes.accessibility/Achromasie.css) they arent able to differ between any color so you should also use just black,white and grayscales. When you use two colors(for example : red and blue) and it can happen that your colors have the same grayscale color and can not be distinguished.Because of this reason the CSS file is without any colors.
 
-Something similar can happen if the Person has Dichromasie. Then the person is not able to distinguish between two colors(For Example: Red and Green what is called either Protanopie when the person sees Green as Red or Deuteranopie when the Person sees Red as Green. [This CSS-File](https://github.com/Cooperate-Project/PapyrusExtensions/blob/master/de.cooperateproject.papyrus.themes.accessibility/RedGreen-Deficit.css) is for People with Green-Red Deficit.
+Something similar can happen if the Person has Dichromasie. Then the person is not able to distinguish between two colors(For Example: Red and Green what is called either Protanopie when the person sees Green as Red or Deuteranopie when the Person sees Red as Green. [This CSS-Fileis for People with Green-Red Deficit](https://github.com/Cooperate-Project/PapyrusExtensions/blob/master/de.cooperateproject.papyrus.themes.accessibility/RedGreen-Deficit.css).
 
 
 
