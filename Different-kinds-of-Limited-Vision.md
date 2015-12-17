@@ -5,4 +5,16 @@ There are some different kinds of limited vision and each affect people in a dif
 *  Dichromasie: Partially Color-Blindness, Affected confound two colors
 *  Protanopie: Mode of Red-Green Color-Blindness, Affected confound Green with Red
 *  Deuteranopie: Mode of Red-Green Color-Blindness, Affected confound Red with Green
-*  Tritanopie: Blue-Yellow Color-Blindness, Affected counfound Blue with Yellow
+*  Tritanopie: Blue-Yellow Color-Blindness, Affected confound Blue with Yellow.
+
+This means you should be aware of the handicap people with colorblindness have.
+
+Here are some examples:
+
+[This CSS file is for People with Anchromasie](https://github.com/Cooperate-Project/PapyrusExtensions/blob/master/de.cooperateproject.papyrus.themes.accessibility/Achromasie.css) they arent able to differ between any color so you should also use just black,white and grayscales. When you use two colors(for example : red and blue) and it can happen that your colors have the same grayscale color and can not be distinguished.
+
+
+
+
+
+
