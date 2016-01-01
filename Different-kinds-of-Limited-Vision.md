@@ -1,8 +1,14 @@
 There are some different kinds of limited vision and each affect people in a different way.
 
 *  Achromasie: Complete Color-Blindness,  Affected can just see black,white and grayscales.
+   Things you have to be aware when you work with People who have Achromasie:
+   - Just use Black,White and Grayscales
+   - [Here an example CSS file for People with Anchromasie](https://github.com/Cooperate-Project/PapyrusExtensions/blob/master/de.cooperateproject.papyrus.themes.accessibility/Achromasie.css) 
 *  Monochromasie: Partially Color-Blindness, Affected can just see one color(Red or Green or Blue) and black,white and grayscales.
+   Things you have to be aware when you work with People who have Monochromasie:
+   - For people with Monochromasie you should do almost the same as you do with Achomasie but you may use  colors       they are able to see.
 *  Dichromasie: Partially Color-Blindness, Affected confound two colors
+  -Because people who have Dichromasie are confounding two colors
 *  Protanopie: Mode of Red-Green Color-Blindness, Affected confound Green with Red
 *  Deuteranopie: Mode of Red-Green Color-Blindness, Affected confound Red with Green
 *  Tritanopie: Blue-Yellow Color-Blindness, Affected confound Blue with Yellow.
