@@ -14,7 +14,8 @@ There are some different kinds of limited vision and each affect people in a dif
 *  Deuteranopie: Mode of Red-Green Color-Blindness, Affected confound Red with Green.
 *  Tritanopie: Blue-Yellow Color-Blindness, Affected confound Blue with Yellow.
 
-Those tree are different kinds of Dichromasie so you have to handle them as told above at Dichromasie. 
+Those tree are different kinds of Dichromasie so you have to handle them as told above at Dichromasie.
+Here you can see example Files for [Red-Green](https://github.com/Cooperate-Project/PapyrusExtensions/blob/master/de.cooperateproject.papyrus.themes.accessibility/RedGreen-Deficit.css) and [Blue-Yellow](https://github.com/Cooperate-Project/PapyrusExtensions/blob/master/de.cooperateproject.papyrus.themes.accessibility/BlueYellow-Deficit.css) 
 
 * Photophobie : People are high light sensitiv so they are flashed very easily.
  - Because of the high sensitivity you should not use any white and use as little bright colors as possible.
