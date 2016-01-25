@@ -32,4 +32,9 @@ When you on a specific tool/file/... to help people with limited vision name the
 A tool for people with Limited Vision is for Example [ZoomText](http://www.zoomtext.de/) which helps by magnifying the screen or changing all colors on the screen to fit a specific set of colors.
 
 
+### Sources
 
+http://www.vischeck.com/info/
+http://webaim.org/articles/visual/blind
+http://webaim.org/articles/visual/lowvision
+http://webaim.org/articles/visual/colorblind
