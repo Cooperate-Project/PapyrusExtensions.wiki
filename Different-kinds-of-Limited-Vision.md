@@ -30,6 +30,7 @@ When you on a specific tool/file/... to help people with limited vision name the
 ### Different Tools
 
 A tool for people with Limited Vision is for Example [ZoomText](http://www.zoomtext.de/) which helps by magnifying the screen or changing all colors on the screen to fit a specific set of colors.
+When you develop a tool/file/...   you should make everything accessible for people with limited vision and not only a part of your work .
 
 
 ### Sources
