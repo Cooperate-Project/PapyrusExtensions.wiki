@@ -38,3 +38,4 @@ A tool for people with Limited Vision is for Example [ZoomText](http://www.zoomt
 *  http://webaim.org/articles/visual/blind 
 *  http://webaim.org/articles/visual/lowvision
 *  http://webaim.org/articles/visual/colorblind 
+*  http://www.zoomtext.de/
